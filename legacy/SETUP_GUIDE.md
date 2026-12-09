@@ -1,3 +1,9 @@
+# Legacy setup guide
+
+This guide is for the old duplicate detector in this folder. Those Google Photos Library scopes no longer allow a library-wide read. For the current connector, follow the root `README.md`.
+
+---
+
 # 🚀 Step-by-Step Setup Guide
 
 ## Prerequisites
