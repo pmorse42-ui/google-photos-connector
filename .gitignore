@@ -1,5 +1,18 @@
+# Secrets and local credentials
 .env
-.env.local
+.env.*
+!.env.example
+.data/
+token.pickle
+credentials.json
+*.pickle
+
+# Node
+node_modules/
+dist/
+coverage/
+
+# Python (legacy detector)
 __pycache__/
 *.py[cod]
 *$py.class
@@ -7,14 +20,15 @@ __pycache__/
 .Python
 build/
 develop-eggs/
-dist/
 downloads/
 *.egg-info/
 .installed.cfg
 *.egg
+.venv/
+venv/
+
+# Output from the legacy duplicate detector
 storage/
 Duplicates from google/
-*.json
-token.pickle
-credentials.json
-.DS_Store
+
+.cursor/mcp.json
